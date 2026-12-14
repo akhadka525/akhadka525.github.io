@@ -1,0 +1,319 @@
+{
+  "name": "Anil Kumar Khadka",
+  "shortName": "Anil Khadka",
+  "role": "PhD candidate in Atmospheric Science",
+  "affiliation": "Atmospheric Sciences Research Center",
+  "university": "University at Albany, SUNY",
+  "asrc": "https://www.albany.edu/asrc",
+  "email": "akkhadka@albany.edu",
+  "scholar": "https://scholar.google.com/citations?user=Id5zk-wAAAAJ&hl=en",
+  "linkedin": "https://www.linkedin.com/in/anil-kumar-khadka-19b385169/",
+  "orcid": "https://orcid.org/0000-0001-9431-4999",
+  "github": "https://github.com/akhadka525",
+  "cv": "AnilKhadkaCV.pdf",
+  "portrait": "images/pic_profile.jpg",
+  "address": [
+    "Harriman Campus · ETEC Building, Room 424G",
+    "1220 Washington Ave.",
+    "Albany, NY 12226"
+  ],
+  "intro": "I study how aircraft exhaust mixes with the atmosphere, from contrail formation and aviation’s climate impacts to plume processes relevant to stratospheric aerosol injection.",
+  "advisor": {
+    "name": "Dr. Fangqun Yu",
+    "url": "https://sites.google.com/view/fangqun-yu"
+  },
+  "bio": [
+    "I am a PhD candidate in Atmospheric Science at the Atmospheric Sciences Research Center (ASRC), University at Albany, State University of New York, advised by Dr. Fangqun Yu. My research lies at the intersection of aerosol microphysics, aviation, and climate.",
+    "My doctoral research investigates aerosol microphysics in aircraft exhaust plumes and the climate effects of persistent contrails. I examine how turbulent mixing, cooling, and dilution govern particle formation and ice nucleation in the near-field plume. These processes determine the initial number and size of contrail ice crystals and, consequently, contrail persistence and radiative impact.",
+    "My research spans plume to global scales, with applications ranging from aviation contrails to proposed stratospheric aerosol injection (SAI). I use large-eddy simulation (LES) to resolve turbulent mixing and particle formation in aircraft exhaust, and I connect these processes to their large-scale atmospheric effects through reduced-order and global atmospheric modeling. This work integrates aviation emissions inventories, ERA5 reanalysis, satellite observations, and in situ measurements.",
+    "Prior to my doctoral studies, I spent six years at the National Atmospheric Resource and Environmental Research Laboratory (NARERL) in Nepal, conducting research on air quality, microclimates, atmospheric hazards, and boundary-layer meteorology. At NARERL, I worked with air pollution dispersion models and conducted field campaigns using SODAR/RASS profilers, instruments mounted on uncrewed aircraft, and surface meteorological stations, and I used these observations to evaluate numerical models."
+  ],
+  "researchInterests": [
+    "Aerosol microphysics",
+    "Aerosol–cloud–radiation interactions",
+    "Aviation contrails and climate",
+    "Stratospheric aerosol injection (SAI)",
+    "Large-eddy simulation and multiscale modeling",
+    "Boundary-layer meteorology and air quality"
+  ],
+  "education": [
+    [
+      "Expected May 2029",
+      "PhD, Atmospheric Science",
+      "University at Albany · Advisor: Dr. Fangqun Yu"
+    ],
+    [
+      "August 2018",
+      "MSc, Physics",
+      "Tribhuvan University · Advisor: Prof. Dr. Ram Prasad Regmi"
+    ],
+    [
+      "August 2014",
+      "BSc, Physics",
+      "Tribhuvan University · Physics, Mathematics, and Statistics"
+    ]
+  ],
+  "experience": [
+    [
+      "August 2023–present",
+      "Research Project Assistant",
+      "The Research Foundation for SUNY · Contrail modeling, ice nucleation, and jet and vortex dynamics"
+    ],
+    [
+      "September 2017–July 2023",
+      "Research Assistant",
+      "NARERL, Tribhuvan University · Field campaigns and modeling for air quality, microclimates, and aviation hazards"
+    ]
+  ],
+  "honors": [
+    [
+      "December 2022",
+      "Berkner Travel Fellowship",
+      "AGU Fall Meeting · Chicago, Illinois"
+    ]
+  ],
+  "cvDetails": {
+    "mastersDissertation": "Mesoscale Meteorological Flows and Air Pollution Dispersion Modeling of Hetauda Cement Factory, Hetauda, Nepal",
+    "projects": [
+      ["2022–2023", "Microclimate modeling and forecasting for Dumre–Bhansar New Town", "A collaborative research project between the New Town Coordination Office, Department of Urban Development and Building Construction (DoUDBC), Ministry of Urban Development, Babarmahal, Kathmandu, Nepal, and the National Atmospheric Resource and Environmental Research Laboratory, Central Department of Physics, Tribhuvan University."],
+      ["2021–2022", "Aviation wind hazard mapping for Tribhuvan International Airport", "A collaborative research project between the Department of Hydrology and Meteorology, Ministry of Energy, Water Resources and Irrigation, Nepal, and the National Atmospheric Resource and Environmental Research Laboratory, Central Department of Physics, Tribhuvan University."],
+      ["2019–2022", "Managing air pollution over the Pokhara Valley", "A collaborative research project between the University Grants Commission, Nepal, and the National Atmospheric Resource and Environmental Research Laboratory, Central Department of Physics, Tribhuvan University."],
+      ["2020–2021", "Air pollution dispersion modeling and control in the Biratnagar–Dharan region", "A collaborative research project between the Department of Environment, Ministry of Forests and Environment, Nepal, and the National Atmospheric Resource and Environmental Research Laboratory, Central Department of Physics, Tribhuvan University."],
+      ["2017–2018", "Air pollution dispersion modeling and control in Kathmandu Valley and Lumbini", "A collaborative research project between the Department of Environment, Ministry of Forests and Environment, Nepal, and the National Atmospheric Resource and Environmental Research Laboratory, Central Department of Physics, Tribhuvan University."]
+    ],
+    "teaching": [
+      ["June 2018–July 2020", "Physics Lecturer (part-time)", "Sagarmatha Multiple College · Kathmandu, Nepal"],
+      ["April 2011–March 2014", "Science Teacher (part-time)", "Orbit English Secondary School · Bhaktapur, Nepal"]
+    ],
+    "training": [
+      ["November 2023", "Data Science Specialization", "Johns Hopkins University · Coursera"]
+    ],
+    "skills": [
+      ["Atmospheric modeling", "Plume-scale, subgrid-scale, and global modeling, large-eddy simulation (LES), reduced-order modeling, mesoscale meteorology, and air pollution dispersion"],
+      ["Atmospheric data", "Aviation emissions inventories, ERA5 reanalysis, satellite observations, in situ measurements, and model evaluation"],
+      ["Field instrumentation", "SODAR/RASS profilers, uncrewed aircraft for boundary-layer profiling, and surface meteorological instruments"]
+    ],
+    "leadership": [
+      "Led and supported NARERL field campaigns on air quality, microclimates, and aviation hazards.",
+      "Contributed to proposals, data documentation, and technical reports for government and academic partners."
+    ]
+  },
+  "news": [
+    [
+      "June 2026",
+      "Climate Engineering Gordon Research Conference",
+      "Presented a poster on contrail-cirrus mitigation and cirrus cloud thinning through controlled ice nuclei seeding in Sunday River, Maine."
+    ],
+    [
+      "December 2025",
+      "AGU Fall Meeting",
+      "Presented research on near-field turbulent mixing and dilution in aircraft exhaust plumes in New Orleans."
+    ],
+    [
+      "November 2025",
+      "ASRC Friday Colloquy",
+      "Spoke about aviation’s non-CO₂ climate impacts and how the pycontrails model helps quantify them."
+    ]
+  ],
+  "research": [
+    {
+      "id": "contrails",
+      "title": "Contrails and aviation climate",
+      "preview": {
+        "image": "images/pic_contrail.jpg",
+        "alt": "An aircraft leaves two white contrails against a blue sky",
+        "caption": "Aircraft contrails over a blue sky."
+      },
+      "short": "I study how contrails form, what makes them persist, and how they affect aviation’s climate impact.",
+      "paragraphs": [
+        "Contrails form when hot, humid aircraft exhaust mixes with cold air and water vapor freezes into ice crystals. In air that is supersaturated with respect to ice, contrails can persist and spread into cirrus clouds.",
+        "I study how turbulent mixing and ice formation in the exhaust plume influence the evolution of contrails, and how persistent contrails affect Earth’s radiative balance across regions and seasons."
+      ]
+    },
+    {
+      "id": "stratospheric-aerosol-injection",
+      "title": "Aircraft plumes and stratospheric aerosol injection",
+      "preview": {
+        "image": "images/plume-mixing.jpg",
+        "alt": "Illustration of a jet with an exhaust plume widening behind it as it mixes with surrounding air",
+        "caption": "Conceptual illustration of aircraft exhaust mixing."
+      },
+      "short": "I use two-dimensional plume modeling, large-eddy simulation (LES), and reduced-order models to study how exhaust mixes and how new particles form in proposed stratospheric aerosol injection (SAI) scenarios.",
+      "paragraphs": [
+        "I study how aircraft exhaust cools, dilutes, and mixes with surrounding air, and how these processes shape new particle formation in plumes relevant to proposed stratospheric aerosol injection (SAI).",
+        "I use two-dimensional plume models and large-eddy simulation (LES) to resolve near-field flow and turbulent mixing. I also use reduced-order models to represent plume-scale processes that occur below the grid resolution of larger atmospheric models."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "year": "2026",
+      "title": "Radiative Forcing Response to Reduced Contrail Ice Formation via Controlled Ice Nuclei Seeding: A Global Study with CoCiP",
+      "authors": "Khadka, A. K. & Yu, F.",
+      "venue": "ACS ES&T Air",
+      "status": "Under review",
+      "url": "https://www.researchsquare.com/article/rs-10179522/v3",
+      "linkLabel": "Preprint"
+    },
+    {
+      "year": "2026",
+      "title": "Effects on Microclimate Distribution in Urbanizing Pristine River Valley in the Middle Hills of Central Himalayas of Nepal",
+      "authors": "Maharjan, S., Shrestha, S., Bhattarai, S., Khadka, A. K., Khatri, H. L., Jaysawal, B. P., Kafle, R., Adhikari, Y. R., Kaphle, G., Shrestha, R. P., & Regmi, R. P.",
+      "venue": "Sustainable Cities and Society: Advances",
+      "status": "Under review",
+      "url": "",
+      "linkLabel": "DOI"
+    },
+    {
+      "year": "2025",
+      "title": "Impacts of 3DVAR Data Assimilation on the Near Surface Weather Variables and Predictability of Rainfall over the Mid-Hills of Central Nepal Himalaya During Pre-Monsoon Season",
+      "authors": "Shrestha, S., Maharjan, S., Khadka, A. K., & Regmi, R. P.",
+      "venue": "Meteorology and Atmospheric Physics, 137(1), 1",
+      "status": "Published",
+      "url": "https://doi.org/10.1007/s00703-024-01050-y",
+      "linkLabel": "DOI"
+    },
+    {
+      "year": "2022",
+      "title": "Post Monsoon Season Spatial Distribution of Groundwater Depth over the Low-Lands of Sunsari District of Eastern Nepal",
+      "authors": "Ghimire, D., Dhakal, D. R., Bhusal, G., Khadka, A. K., Shrestha, S., & Regmi, R. P.",
+      "venue": "Journal of Nepal Physical Society, 8(3), 32-38",
+      "status": "Published",
+      "url": "https://doi.org/10.3126/jnphyssoc.v8i3.50723",
+      "linkLabel": "DOI"
+    },
+    {
+      "year": "2022",
+      "title": "Ionospheric signatures during G2, G3 and G4 storms in mid-latitude",
+      "authors": "Dahal, S., Adhikari, B., Khadka, A. K., Silwal, A., Gupta, S. P., & Chapagain, N. P.",
+      "venue": "Radio Science, 57, e2022RS007430",
+      "status": "Published",
+      "url": "https://doi.org/10.1029/2022RS007430",
+      "linkLabel": "DOI"
+    },
+    {
+      "year": "2020",
+      "title": "The weather hazards associated with the US-Bangla aircraft accident at the Tribhuvan international airport, Nepal",
+      "authors": "Regmi, G., Shrestha, S., Maharjan, S., Khadka, A. K., Regmi, R. P., & Chandra Kaphle, G.",
+      "venue": "Weather and Forecasting, 35(5), 1891-1912",
+      "status": "Published",
+      "url": "https://doi.org/10.1175/WAF-D-19-0183.1",
+      "linkLabel": "DOI"
+    }
+  ],
+  "talks": [
+    {
+      "date": "June 20–26, 2026",
+      "title": "Contrail Cirrus Mitigation and Cirrus Cloud Thinning: Global Radiative Forcing Response to Reduced Contrail Ice Formation via Controlled Ice Nuclei Seeding",
+      "authors": "Khadka, A. K. & Yu, F.",
+      "presenter": "Khadka, A. K.",
+      "format": "Poster Presentation",
+      "venue": "Climate Engineering Gordon Research Seminar and Conference, Sunday River, Maine, USA",
+      "startDate": "2026-06-20"
+    },
+    {
+      "date": "December 15–19, 2025",
+      "title": "Near-field Turbulent Mixing and Spatial Variability in Dilution Ratio in Aircraft Exhaust Plumes: Implications for Contrail Formation and Stratospheric Aerosol Injection",
+      "authors": "Khadka, A. K. & Yu, F.",
+      "presenter": "Khadka, A. K.",
+      "format": "Poster Presentation",
+      "venue": "American Geophysical Union Fall Meeting, New Orleans, LA",
+      "startDate": "2025-12-15"
+    },
+    {
+      "date": "December 11–15, 2023",
+      "title": "Climatic and Environmental Impacts of Urbanization over the Rural Mid-hill River Valley of the Central Nepal Himalaya",
+      "authors": "Maharjan, S., Shrestha, S., Khadka, A. K., Khatri, H. L., Bhattarai, S., Pandey, E. R., Kafle, G. C., & Regmi, R. P.",
+      "presenter": "Maharjan, S.",
+      "format": "Poster Presentation",
+      "venue": "American Geophysical Union Fall Meeting, San Francisco, CA",
+      "startDate": "2023-12-11"
+    },
+    {
+      "date": "December 12–16, 2022",
+      "title": "Boundary Layer Vertical Profiles of Meteorological and Air Pollutant Fields During the Invasion of Regional Pollutants Over Mid-Hills of Central Nepal Himalaya Region",
+      "authors": "Khadka, A. K., Shrestha, S., Maharjan, S., Bhattarai, S., Khatri, H. L., & Regmi, R. P.",
+      "presenter": "Khadka, A. K.",
+      "format": "Poster Presentation",
+      "venue": "American Geophysical Union Fall Meeting, Chicago, IL",
+      "startDate": "2022-12-12"
+    },
+    {
+      "date": "December 9–13, 2019",
+      "title": "Expected Level of PM2.5 over Lumbini World Heritage Site if the Cement and Brick Factories within the 15 km Aerial Distance are Closed",
+      "authors": "Regmi, G., Maharjan, S., Shrestha, S., & Khadka, A. K.",
+      "presenter": "Regmi, G.",
+      "format": "Poster Presentation",
+      "venue": "American Geophysical Union Fall Meeting, San Francisco, CA",
+      "startDate": "2019-12-09"
+    },
+    {
+      "date": "December 10–14, 2018",
+      "title": "Weather Patterns Associated with the US-Bangla BS211 Aircraft Accident at TIA, Kathmandu Valley, Nepal as Revealed by WRF-ARW Simulation",
+      "authors": "Regmi, G., Maharjan, S., Shrestha, S., Khadka, A. K., & Kaphle, G. C.",
+      "presenter": "Regmi, G.",
+      "format": "Oral Presentation",
+      "venue": "American Geophysical Union Fall Meeting, Washington, D.C",
+      "startDate": "2018-12-10"
+    },
+    {
+      "date": "December 27–28, 2017",
+      "title": "Air Pollution Transport Modeling and Airshed Map of Hetauda Cement Factory",
+      "authors": "Khadka, A. K., Shrestha, S., Maharjan, S., & Regmi, R. P.",
+      "presenter": "Khadka, A. K.",
+      "format": "Poster Presentation",
+      "venue": "International Conference on Nano-Materials and Computational Physics, Tribhuvan University, Kathmandu, Nepal",
+      "startDate": "2017-12-27"
+    },
+    {
+      "date": "November 7, 2025",
+      "title": "Aviation Emission and Non-CO₂ Climate Impacts: Contrail Climate Impact Insights from the pycontrails Model",
+      "authors": "Khadka, A. K. & Yu, F.",
+      "presenter": "Khadka, A. K.",
+      "format": "Oral Presentation",
+      "venue": "Friday Colloquy, Atmospheric Sciences Research Center, University at Albany",
+      "startDate": "2025-11-07"
+    },
+    {
+      "date": "September 16–17, 2026",
+      "startDate": "2026-09-16",
+      "title": "Physics-based Parameterizations of initial ice formation in CoCiP: Contributions of vPM and nvPM and implications",
+      "authors": "Yu, F. & Khadka, A. K.",
+      "presenter": "Yu, F.",
+      "format": "Workshop presentation",
+      "venue": "Aircraft Contrail Analysis Workshop 2026, Imperial College London, South Kensington Campus, London, UK"
+    }
+  ],
+  "previousResearch": [
+    {
+      "id": "aerosols",
+      "title": "Aerosols and air quality",
+      "short": "Combining field observations and models to understand how pollution moves through complex terrain.",
+      "paragraphs": [
+        "My aerosol research connects microphysics and dispersion with interactions among aerosols, clouds, and radiation. At NARERL I contributed to work on urban pollution, valley-scale dispersion, and emissions from industrial facilities.",
+        "I use observations from surface instruments, UAV profiles, and SODAR/RASS soundings alongside numerical models to assess transport pathways and potential mitigation strategies."
+      ],
+      "gallery": [
+        {
+          "image": "images/field-profiler.jpg",
+          "alt": "Ground-based atmospheric instruments with a research drone flying above a wooded hillside",
+          "caption": "Ground-based profiling instruments and a drone during fieldwork in Nepal."
+        },
+        {
+          "image": "images/field-drone.jpg",
+          "alt": "An operator pilots an instrumented drone above a paved field site",
+          "caption": "An instrumented drone used for atmospheric field measurements."
+        }
+      ]
+    },
+    {
+      "id": "boundary-layer",
+      "title": "Boundary-layer meteorology",
+      "short": "Measuring how terrain, turbulence, and near-surface weather shape the atmosphere across Nepal.",
+      "paragraphs": [
+        "My field research examines microclimates, atmospheric hazards, and the vertical structure of weather and pollution across Nepal’s valleys and urbanizing areas. I have led and supported field campaigns using remote sensing profilers, UAVs, and meteorological instruments.",
+        "These measurements help evaluate mesoscale weather and dispersion models and support studies of regional pollution, local climate variability, and aviation weather hazards."
+      ]
+    }
+  ]
+}
